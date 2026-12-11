@@ -7,7 +7,7 @@ final class CommandPolicy {
             "help", "list", "stop", "save-all", "save-on", "save-off",
             "whitelist", "ban", "ban-ip", "banlist", "pardon", "pardon-ip",
             "kick", "say", "msg", "tell", "w", "me", "teammsg", "tm",
-            "debug", "perf", "jfr"
+            "debug", "perf", "jfr", "summon"
     );
 
     private CommandPolicy() {}
