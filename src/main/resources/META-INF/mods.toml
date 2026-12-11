@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="stayloyal"
+version="1.0.0"
+displayName="StayLoyal"
+authors="AggelosDaldon"
+displayTest="IGNORE_ALL_VERSION"
+description='''Stay loyal to your survival world. Always-on server-side command restrictions.'''
+
+[[dependencies.stayloyal]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.28,48)"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.stayloyal]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="SERVER"
